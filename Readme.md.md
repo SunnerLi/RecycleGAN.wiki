@@ -1,6 +1,8 @@
 ## Re-cycle GAN
 ### The re-implementation of Re-cycle GAN
 
+![](https://i.imgur.com/gMbKaqy.png)
+
 Abstract
 ---
 This repository try to re-produce the idea of Re-cycle GAN which is purposed by CMU. We tested our code toward waiting-for-you dataset. You should notice that it's not the official implementation.    
