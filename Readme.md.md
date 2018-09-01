@@ -3,7 +3,7 @@
 
 [![Packagist](https://img.shields.io/badge/Pytorch-0.4.1-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.0-blue.svg)]()
-[![Packagist](https://img.shields.io/badge/OpenCV-green.svg)]()
+[![Packagist](https://img.shields.io/badge/Backend-OpenCV_only-green.svg)]()
 
 ![](https://i.imgur.com/gMbKaqy.png)
 
