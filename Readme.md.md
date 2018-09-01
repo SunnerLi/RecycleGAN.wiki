@@ -18,3 +18,7 @@ $ python3 train.py --A <domain_A_path> --B <domain_B_path> --T 3 --resume result
 # For inference
 $ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
 ```
+
+Reference
+---
+[1] A. Bansal, S. Ma, D. Ramanan, and Y. Sheikh. Recycle-gan: Unsupervised video retargeting. arXiv preprint arXiv:1808.05174, 2018.
