@@ -1,1 +1,20 @@
-# Re-cycle GAN on RD
+## Re-cycle GAN
+### The re-implementation of Re-cycle GAN
+
+Abstract
+---
+This repository try to re-produce the idea of Re-cycle GAN which is purposed by CMU. We tested our code toward waiting-for-you dataset. You should notice that it's not the official implementation.    
+
+Usage
+---
+The detail can be found in here. But you should download the dataset here.
+```
+wait_to_be_added
+```
+And you can simply use the following command:
+```
+# For training
+$ python3 train.py --A <domain_A_path> --B <domain_B_path> --T 3 --resume result.pkl --record_iter 500 --n_iter 30000
+# For inference
+$ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
+```
