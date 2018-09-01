@@ -9,7 +9,7 @@
 
 Abstract
 ---
-This repository try to re-produce the idea of Re-cycle GAN which is purposed by CMU. We tested our code toward waiting-for-you dataset. You should notice that it's not the official implementation.    
+This repository try to re-produce the idea of Re-cycle GAN [1] which is purposed by CMU. We tested our code toward waiting-for-you dataset. You should notice that it's not the official implementation.    
 
 Usage
 ---
