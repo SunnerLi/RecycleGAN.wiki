@@ -33,7 +33,7 @@ $ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
 
 Result
 ---
-![](https://i.imgur.com/Ylmasn5.png)    
+![](https://github.com/SunnerLi/recyclegsn/blob/master/img/recycle_val.png)    
 The above image shows the both domain. The left column is the original image in both domain. The middle column is the rendered result which adopt the linear-smoothing function in paper. The right column is the reconstruction result. In our experiment, we don't consider usual cycle-consistency loss but thinking of recycle loss.    
 
 ![](https://github.com/SunnerLi/recyclegsn/blob/clear/img/flower_result.gif)    
