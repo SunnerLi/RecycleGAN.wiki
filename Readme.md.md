@@ -11,6 +11,12 @@ Abstract
 ---
 This repository try to re-produce the idea of Re-cycle GAN [1] which is purposed by CMU. However, since CMU doesn't release any source code and collected dataset, we only extract the simple white and orange flower video to train the model. **You should notice that it's not the official implementation**.    
 
+Branch Explain
+---
+* master: This branch clearly address the code with detailed comment. You can refer to this branch if you are not realize the content of each part.
+* develop: This branch will update the latest version of repo.
+* clear: Since the full comment is lengthy and hard to trace, we also provide the code version with **least** comment in the `recycle_gan.py`. You can read with shortest length.    
+
 Usage
 ---
 The detail can be found in here. But you should download the dataset here.
