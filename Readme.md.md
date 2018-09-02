@@ -15,7 +15,7 @@ Branch Explain
 ---
 * master: This branch clearly address the code with detailed comment. You can refer to this branch if you are not realize the content of each part.
 * develop: This branch will update the latest version of repo.
-* clear: Since the full comment is lengthy and hard to trace, we also provide the code version with **least** comment in the `recycle_gan.py`. You can read with shortest length.    
+* clear: Since the full comment is lengthy and hard to trace, we also provide the code version with **least** comment in the `recycle_gan.py`. Also, some redundant check will be removed to add the readability. You can read with shortest length.    
 
 Usage
 ---
