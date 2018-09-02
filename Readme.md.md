@@ -5,7 +5,7 @@
 [![Packagist](https://img.shields.io/badge/Python-3.5.0-blue.svg)]()
 [![Packagist](https://img.shields.io/badge/Backend-OpenCV_only-green.svg)]()
 
-![](https://i.imgur.com/gMbKaqy.png)
+![](https://github.com/SunnerLi/recyclegsn/blob/clear/img/recycle.png)
 
 Abstract
 ---
@@ -15,7 +15,7 @@ Usage
 ---
 The detail can be found in here. But you should download the dataset here.
 ```
-https://drive.google.com/drive/folders/1x_vkSf4eeIzV-EJFON6CA6LGkhH7QjoF?usp=sharing
+https://drive.google.com/drive/folders/1JDso5HsPJAydaGzNGdQluzJk7bGk1Q1x?usp=sharing
 ```
 And you can simply use the following command:
 ```
@@ -24,6 +24,11 @@ $ python3 train.py --A <domain_A_path> --B <domain_B_path> --T 3 --resume result
 # For inference
 $ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
 ```
+
+Result
+---
+We only show the single flower-to-flower transform result. In the first domain, the flower is composed by green stem and white bundle part. On the opposite domain, the generator can render the orange flower with the green and white tone. The most successful feature is that there is no discontinuous artifact between each frame in time series.    
+![](https://github.com/SunnerLi/recyclegsn/blob/clear/img/flower_result.gif)
 
 Reference
 ---
