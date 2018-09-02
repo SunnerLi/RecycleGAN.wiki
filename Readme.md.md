@@ -27,7 +27,7 @@ $ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
 
 Result
 ---
-We only show the single flower-to-flower transform result. In the first domain, the flower is composed by green stem and white bundle part. On the opposite domain, the generator can render the orange flower with the green and white tone. The most successful feature is that there is no discontinuous artifact between each frame in time series.    
+We only show the single flower-to-flower transform result. In the first domain, the flower is composed by green stem and white bundle part. On the opposite domain, the generator can render the orange flower with the green and white tone. The most successful feature is that **there is no discontinuous artifact** between each frame in time series.    
 ![](https://github.com/SunnerLi/recyclegsn/blob/clear/img/flower_result.gif)
 
 Reference
