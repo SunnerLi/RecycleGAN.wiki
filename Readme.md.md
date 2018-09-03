@@ -1,5 +1,5 @@
 # Re-cycle GAN
-### The re-implementation of Re-cycle GAN
+### The Re-implementation of Re-cycle GAN Idea
 
 [![Packagist](https://img.shields.io/badge/Pytorch-0.4.1-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.0-blue.svg)]()
@@ -20,7 +20,7 @@ Branch Explain
 
 Usage
 ---
-The detail can be found in here. But you should download the dataset here.
+The detail can be found in here. But you should download the dataset from the following link.
 ```
 https://drive.google.com/drive/folders/1JDso5HsPJAydaGzNGdQluzJk7bGk1Q1x?usp=sharing
 ```
@@ -34,10 +34,11 @@ $ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
 
 Result
 ---
-![](https://github.com/SunnerLi/recyclegsn/blob/master/img/recycle_val.png)    
+![](https://github.com/SunnerLi/RecycleGAN/blob/develop/img/recycle_val.png)    
 The above image shows the both domain. The left column is the original image in both domain. The middle column is the rendered result which adopt the linear-smoothing function in paper. The right column is the reconstruction result. In our experiment, we don't consider usual cycle-consistency loss but thinking of recycle loss.    
 
-![](https://github.com/SunnerLi/recyclegsn/blob/clear/img/flower_result.gif)    
+![](https://github.com/SunnerLi/RecycleGAN/blob/develop/img/green_to_orange.gif)    
+![](https://github.com/SunnerLi/RecycleGAN/blob/develop/img/orange_to_green.gif)    
 We only show the single flower-to-flower transform result. In the first domain, the flower is composed by green stem and white bundle part. On the opposite domain, the generator can render the orange flower with the green and white tone. The most successful feature is that **there is no discontinuous artifact** between each frame in time series.    
 
 Reference
