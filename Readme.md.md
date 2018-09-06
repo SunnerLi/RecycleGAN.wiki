@@ -22,7 +22,7 @@ Usage
 ---
 The detail can be found in here. But you should download the dataset from the following link.
 ```
-https://drive.google.com/drive/folders/1JDso5HsPJAydaGzNGdQluzJk7bGk1Q1x?usp=sharing
+https://drive.google.com/drive/folders/1mmWND9ZLK9nZwa8lMQWOVjN5sU_rrWD0?usp=sharing
 ```
 And you can simply use the following command:
 ```
