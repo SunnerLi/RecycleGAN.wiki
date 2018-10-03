@@ -10,7 +10,7 @@
 
 Branch Explain
 ---
-This branch remains the perfect rendered result. However, compare to the correct version of RecycleGAN, there is one big difference. During updating the generator, the adversarial loss is not conducted. You can use the code in this branch to re-produce the result which is shown below.    
+This branch remains the perfect rendered result. However, compare to the correct version of RecycleGAN, there is one big difference. **During updating the generator, the adversarial loss is not conducted**. You can use the code in this branch to re-produce the result which is shown below.    
 
 Usage
 ---
