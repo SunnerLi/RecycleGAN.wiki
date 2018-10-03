@@ -8,15 +8,9 @@
 
 ![](https://github.com/SunnerLi/recyclegsn/blob/clear/img/recycle.png)
 
-Abstract
----
-This repository try to re-produce the idea of Re-cycle GAN [1] which is purposed by CMU. However, since CMU doesn't release any source code and collected dataset, we only extract the simple white and orange flower video to train the model. **You should notice that it's not the official implementation**. The idea of Re-cycle GAN is very similar to [vid2vid](https://github.com/NVIDIA/vid2vid). On the other hand, we provide the simple version whose idea can be traced much easily! For simplicity, this repository doesn't provide multi-GPU training or inference.     
-
 Branch Explain
 ---
-* master: This branch clearly address the code with detailed comment. You can refer to this branch if you are not realize the content of each part.
-* develop: This branch will update the latest version of repo.
-* clear: Since the full comment is lengthy and hard to trace, we also provide the code version with **least** comment in the `recycle_gan.py`. Also, some redundant check will be removed to add the readability. You can read with shortest length.    
+This branch remains the perfect rendered result. However, compare to the correct version of RecycleGAN, there is one big difference. During updating the generator, the adversarial loss is not conducted. You can use the code in this branch to re-produce the result which is shown below.    
 
 Usage
 ---
