@@ -16,6 +16,7 @@ Branch Explain
 ---
 * master: This branch clearly address the code with detailed comment. You can refer to this branch if you are not realize the content of each part.
 * develop: This branch will update the latest version of repo.
+* perfect: This branch contains the code, and you can re-produce the result successfully by this branch.
 * clear: Since the full comment is lengthy and hard to trace, we also provide the code version with **least** comment in the `recycle_gan.py`. Also, some redundant check will be removed to add the readability. You can read with shortest length.    
 
 Usage
@@ -34,14 +35,8 @@ $ python3 demo.py --in <video_path> --direction a2b --resume result.pkl
 
 Result
 ---
-![](https://github.com/SunnerLi/RecycleGAN/blob/master/img/recycle_val.png)    
-The above image shows the both domain. The left column is the original image in both domain. The middle column is the rendered result which adopt the linear-smoothing function in paper. The right column is the reconstruction result. In our experiment, we don't consider usual cycle-consistency loss but thinking of recycle loss.    
-
-![](https://github.com/SunnerLi/RecycleGAN/blob/master/img/green_to_orange.gif)    
-We only show the single flower-to-flower transform result. In the first domain, the flower is composed by green stem and white bundle part, and the flower is orange in the second domain. The above GIF shows that the generator can render the whole image with fire tone, and the plant can be colored into orange.    
-
 ![](https://github.com/SunnerLi/RecycleGAN/blob/master/img/orange_to_green.gif)    
-The next marvelous example is shown above. For the opposite direction, the generator can realize the petal meaning in both domain, and render into white! Also, the stem can be remain as green. As the time extend, the flower will open with green tone. The most successful feature is that **there is no discontinuous artifact** between each frame in time series.    
+The above image shows the result which can be re-produced in `perfect` branch. The detail explanation can be found in `perfect` branch.     
 
 Reference
 ---
